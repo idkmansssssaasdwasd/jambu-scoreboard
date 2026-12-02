@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "jambu_scoreboard",
+  "version": "${version}",
+  "name": "Jambu SMP Scoreboard",
+  "description": "Compact HUD scoreboard for Jambu SMP.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.jambusmp.scoreboard.JambuScoreboardClient"] },
+  "mixins": ["jambu_scoreboard.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
